@@ -33,7 +33,7 @@ jobs:
       - uses: r-lib/actions/setup-r-dependencies@v2
       
       - name: Install hugo
-        run: blogdown::install_hugo(version = "0.170.1")
+        run: blogdown::install_hugo(version = "0.171.0")
         shell: Rscript {0}
 
       # Hugo >= 0.170.0 dropped LibSass; Dart Sass is required for toCSS
