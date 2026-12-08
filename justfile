@@ -12,3 +12,5 @@ post dir=invocation_directory():
 
 hugo:
     Rscript -e "blogdown::install_hugo()"
+sass:
+    brew install dart-sass
