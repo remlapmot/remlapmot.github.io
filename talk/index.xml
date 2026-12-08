@@ -5,12 +5,20 @@
     <link>https://remlapmot.github.io/talk/</link>
       <atom:link href="https://remlapmot.github.io/talk/index.xml" rel="self" type="application/rss+xml" />
     <description>Talks</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 10 Sep 2025 14:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 08 Dec 2026 00:15:25 +0000</lastBuildDate>
     <image>
       <url>https://remlapmot.github.io/images/icon_hu_cee0aaf565334a6a.png</url>
       <title>Talks</title>
       <link>https://remlapmot.github.io/talk/</link>
     </image>
+    
+    <item>
+      <title>&#39;But it works on my machine&#39;: Self-contained scripts and the last mile of code sharing</title>
+      <link>https://remlapmot.github.io/talk/2026_bennett/</link>
+      <pubDate>Tue, 08 Dec 2026 00:15:25 +0000</pubDate>
+      <guid>https://remlapmot.github.io/talk/2026_bennett/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Executable Python scripts with inline metadata and why friends don&#39;t let friends install R packages with remotes::install_github()</title>
