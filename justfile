@@ -9,3 +9,6 @@ render:
 
 post dir=invocation_directory():
     Rscript -e "rmarkdown::render_site('{{ dir }}/index.en.Rmd', encoding = 'UTF-8')"
+
+hugo:
+    Rscript -e "blogdown::install_hugo()"
