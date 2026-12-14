@@ -1,5 +1,5 @@
 options(
-  blogdown.hugo.version = "0.172.2",
+  blogdown.hugo.version = "0.172.3",
   blogdown.generator.server = TRUE,
   blogdown.hugo.server = c('-D', '-F', '--navigateToChanged'),
   blogdown.method = "markdown"
