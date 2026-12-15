@@ -100,7 +100,7 @@ date_format = "Jan 2006"
   certificate_url = ""
   date_start = "2019-06-01"
   date_end = ""
-  description = "My confunnel command is available as an official command in Stata 16 as `meta funnelplot ..., contours(...)`."
+  description = "My `confunnel` command is available as an official command in Stata 16 as `meta funnelplot ..., contours(...)`."
 
 [[item]]
   organization = "Stata Press"
