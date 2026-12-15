@@ -2,13 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://remlapmot.github.io/category/blog/</loc>
+    <lastmod>2026-12-15T04:30:00+00:00</lastmod>
+  </url><url>
+    <loc>https://remlapmot.github.io/categories/</loc>
+    <lastmod>2026-12-15T04:30:00+00:00</lastmod>
+  </url><url>
+    <loc>https://remlapmot.github.io/</loc>
+    <lastmod>2026-12-15T04:30:00+00:00</lastmod>
+  </url><url>
+    <loc>https://remlapmot.github.io/tag/github/</loc>
+    <lastmod>2026-12-15T04:30:00+00:00</lastmod>
+  </url><url>
+    <loc>https://remlapmot.github.io/post/2026/github-unwrapped-2026/</loc>
+    <lastmod>2026-12-15T04:30:00+00:00</lastmod>
+  </url><url>
+    <loc>https://remlapmot.github.io/post/</loc>
+    <lastmod>2026-12-15T04:30:00+00:00</lastmod>
+  </url><url>
+    <loc>https://remlapmot.github.io/tags/</loc>
+    <lastmod>2026-12-15T04:30:00+00:00</lastmod>
+  </url><url>
     <loc>https://remlapmot.github.io/talk/2026_bennett/</loc>
     <lastmod>2026-12-08T00:15:25+00:00</lastmod>
   </url><url>
     <loc>https://remlapmot.github.io/authors/</loc>
-    <lastmod>2026-12-08T00:15:25+00:00</lastmod>
-  </url><url>
-    <loc>https://remlapmot.github.io/</loc>
     <lastmod>2026-12-08T00:15:25+00:00</lastmod>
   </url><url>
     <loc>https://remlapmot.github.io/talk/</loc>
@@ -17,20 +35,11 @@
     <loc>https://remlapmot.github.io/author/tom-palmer/</loc>
     <lastmod>2026-12-08T00:15:25+00:00</lastmod>
   </url><url>
-    <loc>https://remlapmot.github.io/category/blog/</loc>
-    <lastmod>2026-09-17T12:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://remlapmot.github.io/categories/</loc>
-    <lastmod>2026-09-17T12:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://remlapmot.github.io/post/2026/self-contained-r-script-for-quarto/</loc>
     <lastmod>2026-08-17T07:00:00+00:00</lastmod>
   </url><url>
     <loc>https://remlapmot.github.io/tag/ir/</loc>
     <lastmod>2026-08-17T07:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://remlapmot.github.io/post/</loc>
-    <lastmod>2026-09-17T12:00:00+00:00</lastmod>
   </url><url>
     <loc>https://remlapmot.github.io/tag/quarto/</loc>
     <lastmod>2026-08-17T07:00:00+00:00</lastmod>
@@ -43,9 +52,6 @@
   </url><url>
     <loc>https://remlapmot.github.io/tag/rv/</loc>
     <lastmod>2026-08-17T07:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://remlapmot.github.io/tags/</loc>
-    <lastmod>2026-09-17T12:00:00+00:00</lastmod>
   </url><url>
     <loc>https://remlapmot.github.io/tag/uv/</loc>
     <lastmod>2026-08-17T07:00:00+00:00</lastmod>
@@ -67,9 +73,6 @@
   </url><url>
     <loc>https://remlapmot.github.io/post/2026/manylinux-packages/</loc>
     <lastmod>2026-02-12T07:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://remlapmot.github.io/tag/github/</loc>
-    <lastmod>2025-12-05T20:23:00+00:00</lastmod>
   </url><url>
     <loc>https://remlapmot.github.io/post/2025/github-unwrapped-2025/</loc>
     <lastmod>2025-12-05T20:23:00+00:00</lastmod>
