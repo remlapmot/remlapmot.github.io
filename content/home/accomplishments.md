@@ -19,6 +19,14 @@ date_format = "Jan 2006"
 #   Begin/end multi-line descriptions with 3 quotes `"""`.
 
 [[item]]
+  title = "Efficient estimation of target trials in electronic health records data"
+  organization = "National Institute for Health and Care Research (NIHR), Better Methods Better Research Programme"
+  organization_url = "https://www.nihr.ac.uk/"
+  url = "https://www.nihr.ac.uk/funding-programmes/better-methods-better-research"
+  date_start = "2027-01-01"
+  description = "NIHR Better Methods, Better Research programme; grant number NIHR510725; £500,000, 01-2027 to 12-2029. To develop methods and software for target trial estimation, specifically sequential target trial estimation, in electronic health records data."
+
+[[item]]
   title = "OpenSAFELY awarded The Queen Elizabeth Prize for Education"
   organization = "Bennett Institute, University of Oxford"
   organization_url = "https://www.bennett.ox.ac.uk/"
