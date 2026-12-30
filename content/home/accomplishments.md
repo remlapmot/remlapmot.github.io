@@ -24,7 +24,7 @@ date_format = "Jan 2006"
   organization_url = "https://www.nihr.ac.uk/"
   url = "https://www.nihr.ac.uk/funding-programmes/better-methods-better-research"
   date_start = "2027-01-01"
-  description = "NIHR Better Methods, Better Research programme; grant number NIHR510725; £500,000, 01-2027 to 12-2029. To develop methods and software for target trial estimation, specifically sequential target trial estimation, in electronic health records data."
+  description = "**Palmer T (PI)**, Madley-Dowd P, Walker V, Hulme W, Sterne JAC. NIHR Better Methods, Better Research programme; grant number NIHR510725; £500,000, 01-2027 to 12-2029. To develop methods and software (e.g., SEQTaRget, pySEQTarget) for target trial estimation, specifically sequential target trial estimation, in electronic health records data."
 
 [[item]]
   title = "OpenSAFELY awarded The Queen Elizabeth Prize for Education"
